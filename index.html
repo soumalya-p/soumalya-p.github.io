@@ -14,8 +14,6 @@
 <meta property="og:image" content="https://soumalya-p.github.io/assets/soumalya.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/spectral-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,13 +34,10 @@
 }
 </script>
 <style>
-@font-face{font-family:"Spectral";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/spectral-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Spectral";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/spectral-latin-400-italic.woff2) format("woff2")}
-@font-face{font-family:"Spectral";font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/spectral-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:"Spectral";font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/spectral-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/instrument-sans-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Tinos";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/tinos-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Tinos";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/tinos-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Tinos";font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/tinos-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Tinos";font-style:italic;font-weight:700;font-display:swap;src:url(assets/fonts/tinos-latin-700-italic.woff2) format("woff2")}
 :root{
   --paper:#F5F7F8;
   --ink:#0F1E36;
@@ -52,8 +47,8 @@
   --acceptor:#C8283A;
   --fol:#3C7848;
   --cob:#E41818;
-  --serif:"Spectral", Georgia, "Times New Roman", serif;
-  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:"Times New Roman", Times, "Tinos", "Liberation Serif", serif;
+  --sans:var(--serif);
   --wrap:1120px;
   --gutter:clamp(16px, 4vw, 40px);
 }
@@ -222,7 +217,7 @@ ul.plainlist .yr{color:var(--ink-2);font-variant-numeric:tabular-nums;font-size:
         </div>
         <h1 id="name">Soumalya Pramanik</h1>
         <p class="lead">I’m a biophysical chemist. I measure how proteins change shape while they work, one molecule at a time, and connect those measurements to crystal structures and simulations.</p>
-        <p class="status">Looking for summer 2027 R&amp;D internships in biopharma protein science, analytical and measurement science, and computational biophysics.</p>
+        <p class="status">Open to R&amp;D internships.</p>
         <div class="actions">
           <a class="btn" href="mailto:soumalya@umich.edu">Email me</a>
           <a class="plain" href="https://www.linkedin.com/in/soumalya-pramanik-461789222/">LinkedIn</a>
@@ -306,7 +301,7 @@ ul.plainlist .yr{color:var(--ink-2);font-variant-numeric:tabular-nums;font-size:
           <p>I run sensitive instruments on my own and design each experiment so a measurement answers one clear question.</p>
           <ul class="ticks">
             <li>Single-molecule FRET, confocal ALEX and TIRF</li>
-            <li>Independent operation of the ALEX confocal microscope at U-M’s SMART Center</li>
+            <li>Independent operation of single-molecule microscopes</li>
             <li>Correction of fluorescence data for background, leakage and detection efficiency</li>
             <li>Fluorescence, photoluminescence and UV–Vis spectroscopy</li>
             <li>SEM, TEM and X-ray diffraction of nanomaterials</li>
@@ -383,13 +378,14 @@ ul.plainlist .yr{color:var(--ink-2);font-variant-numeric:tabular-nums;font-size:
           <ul class="plainlist">
             <li><span class="yr">Expected 2029</span>PhD, Chemistry, University of Michigan<br><span class="where" style="color:var(--ink-2)">Advisor: Markos Koutmos</span></li>
             <li><span class="yr">2026</span>M.S., Chemistry, University of Michigan (GPA 4.0/4.0)</li>
-            <li><span class="yr">2023</span>M.Sc., Chemistry, Presidency University, Kolkata<br><span style="color:var(--ink-2)">First rank, Physical Chemistry Division</span></li>
+            <li><span class="yr">2023</span>M.Sc., Chemistry, Presidency University, Kolkata</li>
             <li><span class="yr">2021</span>B.Sc., Chemistry, Presidency University, Kolkata</li>
           </ul>
         </div>
         <div>
           <h3>Honors</h3>
           <ul class="plainlist">
+            <li><span class="yr">2026</span>Rackham Candidacy Research Grant, University of Michigan</li>
             <li><span class="yr">2025</span>Rackham Predoctoral Research Grant, University of Michigan</li>
             <li><span class="yr">2023</span>First place, Postgraduate Students’ Seminar Competition, Calcutta University</li>
             <li><span class="yr">2021</span>Third place, Science Content Development, Ministry of Culture, Government of India</li>
@@ -402,7 +398,7 @@ ul.plainlist .yr{color:var(--ink-2);font-variant-numeric:tabular-nums;font-size:
         <div>
           <h3>Teaching</h3>
           <ul class="plainlist">
-            <li><span class="yr">2025 – 2026</span>Graduate Student Instructor, CHEM 230 Physical Chemical Principles and Applications (three terms)</li>
+            <li><span class="yr">2025 – 2027</span>Graduate Student Instructor, CHEM 230 Physical Chemical Principles and Applications (four terms)</li>
             <li><span class="yr">2024 – 2025</span>Graduate Student Instructor, CHEM 125 General Chemistry Laboratory (three terms, lead GSI in summer 2025)</li>
           </ul>
         </div>
