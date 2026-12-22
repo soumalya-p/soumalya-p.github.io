@@ -308,7 +308,7 @@ ul.plainlist .yr{color:var(--ink-2);font-variant-numeric:tabular-nums;font-size:
 
       <figure class="md" id="md" aria-labelledby="md-cap">
         <div class="md-stage">
-          <img id="mdFrame" src="assets/md/f00.webp" width="963" height="863" alt="Ribbon model of methionine synthase coloured by domain. As the simulation runs, the green folate domain swings away from the red B12 domain, and the dye on the folate domain moves away from the dye on the B12 domain.">
+          <img id="mdFrame" src="assets/md/f00.webp?v=2" width="963" height="863" alt="Ribbon model of methionine synthase coloured by domain. As the simulation runs, the green folate domain swings away from the red B12 domain, and the dye on the folate domain moves away from the dye on the B12 domain.">
           <svg class="md-over" viewBox="0 0 963 863" aria-hidden="true" focusable="false">
             <line id="mdLine" x1="292.1" y1="318.4" x2="592.3" y2="314.6" stroke="#0F1E36" stroke-width="3" stroke-dasharray="9 8" stroke-linecap="round"/>
             <circle id="donGlow" cx="292.1" cy="318.4" r="34" fill="url(#gDon)" opacity=".42"/>
@@ -656,7 +656,7 @@ ul.plainlist .yr{color:var(--ink-2);font-variant-numeric:tabular-nums;font-size:
   var fig=$('md'), img=$('mdFrame'), slide=$('mdSlide'), btn=$('mdPlay');
   var line=$('mdLine'), dG=$('donGlow'), aG=$('accGlow'), dD=$('donDot'), aD=$('accDot'), rT=$('mdR'), rBg=$('mdRbg');
   var oT=$('mdT'), oD=$('mdD'), oE=$('mdE'), sDot=$('sparkDot');
-  var src=function(i){return 'assets/md/f'+(i<10?'0':'')+i+'.webp';};
+  var src=function(i){return 'assets/md/f'+(i<10?'0':'')+i+'.webp?v=2';};
   var sx=function(t){return 30+282*t/T_MAX;}, sy=function(e){return 6+38*(1-e);};
   var d=''; F.forEach(function(f,i){d+=(i?'L':'M')+sx(f[0]).toFixed(1)+' '+sy(f[2]).toFixed(1);});
   $('sparkPath').setAttribute('d',d);
